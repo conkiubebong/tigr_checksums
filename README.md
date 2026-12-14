@@ -30,6 +30,6 @@ Data is a `list[int]` of bytes (0 to 255).
 |---|---|---|
 | `crc32` | CRC-32: one-shot, update, combine | [Usage](checksums/docs/usage.md), [Blocks](checksums/docs/blocks.md) |
 | `adler32` | Adler-32: one-shot, update, combine | [Usage](checksums/docs/usage.md), [Blocks](checksums/docs/blocks.md) |
-| `checksums` | both, plus `adler32_bytes` and `ADLER_BLOCK`; not in a release yet | [Usage](checksums/docs/usage.md#the-checksums-import) |
+| `checksums` | both, plus `ADLER_BLOCK`; not in a release yet | [Usage](checksums/docs/usage.md#the-checksums-import) |
 
 Full index: [checksums/docs/README.md](checksums/docs/README.md). Licence: [MIT](checksums/LICENSE-MIT) or [Apache-2.0](checksums/LICENSE-APACHE).

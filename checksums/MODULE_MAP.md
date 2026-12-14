@@ -24,8 +24,8 @@ Verified on Windows x64 and Linux x64.
 
 ## Public API
 
-- `checksums`: every name of the two lists below, plus `adler32_bytes(data)` and `ADLER_BLOCK`.
-- `adler32`: `adler32(data)`, `adler32_update(previous, data)`, `adler32_combine(left, right, right_length)`, `ADLER_MOD`.
+- `checksums`: every name of the two lists below, plus `ADLER_BLOCK`.
+- `adler32`: `adler32(data)`, `adler32_bytes(data)`, `adler32_update(previous, data)`, `adler32_combine(left, right, right_length)`, `ADLER_MOD`.
 - `crc32`: `crc32(data)`, `crc32_update(previous, data)`, `crc32_combine(left, right, right_length)`, `crc32_combine_gen(right_length)`, `crc32_combine_op(left, right, operator)`, `CRC32_TABLE`.
 
 ## Dependencies

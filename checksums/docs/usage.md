@@ -30,7 +30,7 @@ To checksum data in several pieces, see [Checksums from blocks](blocks.md).
 
 ## The `checksums` import
 
-`checksums` re-exports the public API of both checksums. It is the only import that gives `adler32_bytes` and `ADLER_BLOCK`: the `adler32` import does not export them.
+`checksums` re-exports the public API of both checksums. It is the only import that gives `ADLER_BLOCK`. `adler32_bytes` is also exported by `adler32`, but it is newer than v0.2.0 and not in a release yet.
 
 This import is not in a release yet. Use it from a source checkout by passing the repository root: `daomai run app.tg --path path/to/tigr-checksums`.
 
@@ -55,7 +55,7 @@ Pass a buffer or block as `list[int]`, with each byte in `0..255`; the functions
 | Name | Imports | Behavior |
 | --- | --- | --- |
 | `adler32(data)` | `adler32`, `checksums` | Adler-32 with the initial value `1`. Empty input returns `1`. |
-| `adler32_bytes(data)` | `checksums` | The same for a `bytearray`. |
+| `adler32_bytes(data)` | `adler32`, `checksums` | The same for a `bytearray`. Not in a release yet. |
 | `adler32_update(previous, data)` | `adler32`, `checksums` | Extend an Adler-32 with a block of bytes. |
 | `adler32_combine(left, right, right_length)` | `adler32`, `checksums` | Combine two checksums in concatenation order. |
 | `ADLER_MOD` | `adler32`, `checksums` | Modulus `65521` of the two Adler sums. |
