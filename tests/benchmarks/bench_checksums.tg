@@ -1,5 +1,5 @@
 # Throughput of crc32 and adler32. Build with --release and run:
-#   daomai build benchmarks/bench_checksums.tg --path . --release -o bench_checksums.exe
+#   daomai build tests/benchmarks/bench_checksums.tg --path . --release -o bench_checksums.exe
 import time
 from crc32 import crc32
 from adler32 import adler32
