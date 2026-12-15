@@ -4,8 +4,16 @@
   "summary": "CRC-32 (IEEE) and Adler-32 checksums with one-shot, incremental and combine APIs.",
   "domain": "encoding",
   "use_when": "Compute CRC-32 or Adler-32 for ZIP, PNG, gzip or zlib data; not for cryptographic hashing.",
-  "keywords": ["crc32", "crc-32", "adler32", "checksum", "gzip", "zip", "png"],
-  "latest": "v0.3.0",
+  "keywords": [
+    "crc32",
+    "crc-32",
+    "adler32",
+    "checksum",
+    "gzip",
+    "zip",
+    "png"
+  ],
+  "latest": "v0.3.1",
   "versions": {
     "v0.1.5": {
       "url": "https://github.com/conkiubebong/tigr-checksums/releases/download/v0.1.5/tigr-checksums-v0.1.5.zip",
@@ -22,6 +30,12 @@
     "v0.3.0": {
       "url": "https://github.com/conkiubebong/tigr_checksums/releases/download/v0.3.0/tigr_checksums-v0.3.0.zip",
       "sha256": "334fbec1e7478f2d4dff0fd3d144cc32c2a2236cba43f8c5d4809bfd98f87ec0",
+      "date": "2026-12-15",
+      "dependencies": {}
+    },
+    "v0.3.1": {
+      "url": "https://github.com/conkiubebong/tigr_checksums/releases/download/v0.3.1/tigr_checksums-v0.3.1.zip",
+      "sha256": "804c0f25989193b50be4da85ff9ff7a0ff31d131624770763b1af5676a39f02f",
       "date": "2026-12-15",
       "dependencies": {}
     }
