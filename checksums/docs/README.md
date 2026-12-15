@@ -1,4 +1,4 @@
-# tigr-checksums documentation
+# tigr_checksums documentation
 
 - [Usage](usage.md): install, imports, one-shot checksums, API reference.
 - [Checksums from blocks](blocks.md): incremental updates and combining.

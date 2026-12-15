@@ -2,7 +2,7 @@
 
 ## Capabilities
 
-Install `tigr-checksums` with `daomai install tigr-checksums`. Public imports `crc32` and `adler32` resolve through the root files `adler32.tg` and `crc32.tg`. `checksums` resolves through `checksums/__init__.tg` and is not yet a declared import in a release. The module has no runtime distribution dependencies. See the [usage page](docs/usage.md).
+Install `tigr_checksums` with `daomai install tigr_checksums`. Public imports `crc32` and `adler32` resolve through the root files `adler32.tg` and `crc32.tg`. `checksums` resolves through `checksums/__init__.tg` and is not yet a declared import in a release. The module has no runtime distribution dependencies. See the [usage page](docs/usage.md).
 
 | Capability | API | Implementation owner |
 | --- | --- | --- |

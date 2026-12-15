@@ -1,4 +1,4 @@
-# tigr-checksums
+# tigr_checksums
 
 CRC-32 (IEEE, as used by ZIP, PNG and gzip) and Adler-32 (as used by zlib) checksums for Tigr. One-shot, incremental and combine APIs, with no runtime module dependencies. Tested on Windows x64 and Linux x64.
 
@@ -7,7 +7,7 @@ CRC-32 (IEEE, as used by ZIP, PNG and gzip) and Adler-32 (as used by zlib) check
 Run from the consumer project's directory.
 
 ```sh
-daomai install tigr-checksums
+daomai install tigr_checksums
 ```
 
 ## Quick start

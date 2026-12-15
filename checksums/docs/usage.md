@@ -5,10 +5,10 @@
 Run from the consumer project's directory.
 
 ```sh
-daomai install tigr-checksums
+daomai install tigr_checksums
 ```
 
-You can also pass the ZIP URL from the [latest release](https://github.com/conkiubebong/tigr-checksums/releases/latest) to `daomai install`.
+You can also pass the ZIP URL from the [latest release](https://github.com/conkiubebong/tigr_checksums/releases/latest) to `daomai install`.
 
 ## One-shot checksums
 
@@ -32,7 +32,7 @@ To checksum data in several pieces, see [Checksums from blocks](blocks.md).
 
 `checksums` re-exports the public API of both checksums. It is the only import that gives `ADLER_BLOCK`. `adler32_bytes` is also exported by `adler32`, but it is newer than v0.2.0 and not in a release yet.
 
-This import is not in a release yet. Use it from a source checkout by passing the repository root: `daomai run app.tg --path path/to/tigr-checksums`.
+This import is not in a release yet. Use it from a source checkout by passing the repository root: `daomai run app.tg --path path/to/tigr_checksums`.
 
 ```tigr
 from checksums import adler32, adler32_bytes, crc32
