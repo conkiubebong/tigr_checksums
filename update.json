@@ -1,6 +1,10 @@
 {
   "name": "tigr_checksums",
   "description": "Calculate CRC-32 and Adler-32 checksums.",
+  "summary": "CRC-32 (IEEE) and Adler-32 checksums with one-shot, incremental and combine APIs.",
+  "domain": "encoding",
+  "use_when": "Compute CRC-32 or Adler-32 for ZIP, PNG, gzip or zlib data; not for cryptographic hashing.",
+  "keywords": ["crc32", "crc-32", "adler32", "checksum", "gzip", "zip", "png"],
   "latest": "v0.3.0",
   "versions": {
     "v0.1.5": {

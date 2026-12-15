@@ -3,7 +3,7 @@
 param([string]$Daomai = 'daomai')
 $root = Split-Path $PSScriptRoot -Parent
 Set-Location $root
-$exe = Join-Path ([IO.Path]::GetTempPath()) 'tigr-checksums-test.exe'
+$exe = Join-Path ([IO.Path]::GetTempPath()) 'tigr_checksums-test.exe'
 $failed = 0
 foreach ($t in 'test_checksums', 'smoke_test') {
     & $Daomai build "tests/$t.tg" --path . -o $exe
